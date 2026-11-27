@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">清屏</string>
+    <string name="accessibility_desc">用于识别其他应用中的广告页面和关闭按钮，并在必要时返回上一页。清屏不会读取密码、短信等内容。</string>
+</resources>
